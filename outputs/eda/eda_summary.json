@@ -1,0 +1,36 @@
+{
+  "n_rows": 15411,
+  "n_cols": 13,
+  "n_brands": 32,
+  "n_models": 120,
+  "missing_values": {
+    "car_name": 0,
+    "brand": 0,
+    "model": 0,
+    "vehicle_age": 0,
+    "km_driven": 0,
+    "seller_type": 0,
+    "fuel_type": 0,
+    "transmission_type": 0,
+    "mileage": 0,
+    "engine": 0,
+    "max_power": 0,
+    "seats": 0,
+    "selling_price": 0
+  },
+  "selling_price_stats": {
+    "min": 40000.0,
+    "median": 556000.0,
+    "mean": 774971.1164103562,
+    "max": 39500000.0,
+    "std": 894128.3632627019
+  },
+  "top_correlations_with_price": {
+    "max_power": 0.7502,
+    "engine": 0.5858,
+    "seats": 0.115,
+    "km_driven": -0.08,
+    "vehicle_age": -0.2419,
+    "mileage": -0.3055
+  }
+}

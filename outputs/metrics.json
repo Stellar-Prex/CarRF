@@ -1,0 +1,47 @@
+{
+  "selected_model": "baseline",
+  "best_params": {
+    "n_estimators": 100,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": 0.8,
+    "max_depth": 15
+  },
+  "baseline_metrics": {
+    "rmse": 199075.05173063997,
+    "mae": 94531.24875780147,
+    "r2": 0.9473540981960815
+  },
+  "tuned_metrics": {
+    "rmse": 200747.27506107884,
+    "mae": 93001.6187776625,
+    "r2": 0.9464659361399002
+  },
+  "final_metrics": {
+    "rmse": 199075.05173063997,
+    "mae": 94531.24875780147,
+    "r2": 0.9473540981960815
+  },
+  "top_5_features": [
+    {
+      "feature": "max_power",
+      "importance": 0.3785946852594777
+    },
+    {
+      "feature": "model_encoded",
+      "importance": 0.3565977262701239
+    },
+    {
+      "feature": "vehicle_age",
+      "importance": 0.1153714796451272
+    },
+    {
+      "feature": "brand_encoded",
+      "importance": 0.0633684988418731
+    },
+    {
+      "feature": "km_driven",
+      "importance": 0.04861167568422007
+    }
+  ]
+}
